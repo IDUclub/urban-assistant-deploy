@@ -53,8 +53,7 @@ paths:
     - synapse_service_password
     - system_password
   dev/idu-dvd:
-    - auth_helper_api_key
-    - dvd_auth_helper_url
+    - dvd_admin_public_url
     - dvd_embeddings_url
     - dvd_llm_base_url
     - dvd_minio_endpoint
@@ -68,10 +67,9 @@ paths:
     - redis_password
     - service_auth_client_secret
   dev/normgraph:
-    - auth_helper_api_url
     - neo4j_password
     - neo4j_user
-    - ng_auth_helper_api_key
+    - ng_admin_public_url
     - ng_embeddings_url
     - ng_llm_base_url
     - ng_neo4j_uri

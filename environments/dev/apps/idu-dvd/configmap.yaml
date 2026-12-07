@@ -21,6 +21,7 @@ data:
   DVD_KAFKA_SCHEMA_REGISTRY_URL: http://schema-registry.kafka.svc.cluster.local:8081
   DVD_SERVICE_AUTH_REALM: IDU
   DVD_SERVICE_AUTH_CLIENT_ID: idu-dvd
+  DVD_ADMIN_OIDC_CLIENT_ID: dvd-admin
   DVD_LOG_LEVEL: INFO
   DVD_LOG_DIR: /tmp/idu-dvd/logs
   DVD_LOG_FILE: app.log

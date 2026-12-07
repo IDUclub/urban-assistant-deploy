@@ -21,6 +21,7 @@ data:
   NG_RECONCILE_ON_STARTUP: "true"
   NG_SERVICE_AUTH_REALM: IDU
   NG_SERVICE_AUTH_CLIENT_ID: normgraph
+  NG_ADMIN_OIDC_CLIENT_ID: normgraph-admin
   NG_LOG_LEVEL: INFO
   NG_LOG_DIR: /tmp/normgraph/logs
   NG_LOG_FILE: app.log
